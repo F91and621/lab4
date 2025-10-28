@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<books>
+    <book id="1">
+        <title>Learning XML</title>
+        <author>Erik T. Ray</author>
+        <price>39.95</price>
+    </book>
+    <book id="2">
+        <title>Professional XML</title>
+        <author>Bill Evjen, et al.</author>
+        <price>49.99</price>
+    </book>
+    <!-- Add more books as needed -->
+</books>
